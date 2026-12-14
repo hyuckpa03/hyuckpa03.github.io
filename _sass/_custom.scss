@@ -32,3 +32,31 @@ h4 {
   margin-top: 1.6rem;
   font-weight: 500;
 }
+
+// Section headings ("news", "selected publications", project categories) start with a capital letter.
+.post h2::first-letter {
+  text-transform: uppercase;
+}
+
+// On wide screens, align the profile photo with the name instead of below it.
+@media (min-width: 768px) {
+  .post-header:has(+ article > .profile) {
+    padding-right: 32%;
+  }
+  .post article > .profile {
+    margin-top: -6.2rem;
+  }
+}
+
+.post article > h2 {
+  margin-top: 2.5rem;
+}
+
+// Keep the photo a reasonable size on phones.
+@media (max-width: 767.98px) {
+  .post article > .profile {
+    width: 60%;
+    margin: 0 auto 1.5rem;
+    float: none;
+  }
+}

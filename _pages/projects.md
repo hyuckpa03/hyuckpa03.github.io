@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Autonomous driving, robotics, and AI projects.
 nav: true

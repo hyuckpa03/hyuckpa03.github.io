@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: AI, Big Data & Management @ <a href='https://www.kookmin.ac.kr/'>Kookmin University</a> · Autonomous Driving · ROS 2
 
