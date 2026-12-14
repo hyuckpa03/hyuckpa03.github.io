@@ -1,10 +1,7 @@
 cv:
   name: Woohyuck Jang
-  label: Undergraduate, Autonomous Driving & AI
   email: hyuckpa0513@gmail.com
   location: Seoul, South Korea
-  image: ""
-  summary: Undergraduate at Kookmin University working on autonomous driving across perception, tracking, planning, control, and ROS 2 systems.
 
   social_networks:
     - network: GitHub
@@ -97,27 +94,43 @@ cv:
       - title: Grand Prize (1st Place), 2026 AI·SW Mobility Contest
         date: 2026-10
         awarder: Minister of Land, Infrastructure and Transport
+        authors:
+          - "Minister of Land, Infrastructure and Transport"
       - title: Bronze Award, 2025 COSS AWS DeepRacer Championship League
         date: 2026-01
         awarder: Inha University COSS Future Vehicle Program
+        authors:
+          - "Inha University COSS Future Vehicle Program"
       - title: Excellence Award, D&A Session
         date: 2025-12
         awarder: Data Analytics Society, Kookmin University
+        authors:
+          - "Data Analytics Society, Kookmin University"
       - title: Excellence Award (2nd Place), 2025 Chuncheon AWS DeepRacer Championship
         date: 2025-10
         awarder: Mayor of Chuncheon
+        authors:
+          - "Mayor of Chuncheon"
       - title: Excellence Award, KBO NINE Season 2024 ESG Idea Competition
         date: 2024-09
         awarder: Korea Youth Entrepreneurship Foundation
+        authors:
+          - "Korea Youth Entrepreneurship Foundation"
       - title: 1st Prize, 2024 KMU Mobile App Hackathon
         date: 2024-05
         awarder: President of Kookmin University
+        authors:
+          - "President of Kookmin University"
       - title: Insong Cultural Foundation Scholarship (Science & Engineering Track)
         date: 2026-10
         awarder: Insong Cultural Foundation
+        authors:
+          - "Insong Cultural Foundation"
       - title: COSS Future Vehicle Performance Scholarship
         date: 2025-09
         awarder: Kookmin University COSS Future Vehicle Program
+        authors:
+          - "Kookmin University COSS Future Vehicle Program"
 
     Skills:
       - name: Programming
