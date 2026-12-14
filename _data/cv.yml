@@ -1,189 +1,139 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Woohyuck Jang
+  label: Undergraduate, Autonomous Driving & AI
+  email: hyuckpa0513@gmail.com
+  location: Seoul, South Korea
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Undergraduate at Kookmin University working on autonomous driving across perception, tracking, planning, control, and ROS 2 systems.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: hyuckpa03
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: woohyuckjang
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Kookmin University
+        location: Seoul, South Korea
+        url: https://www.kookmin.ac.kr/
+        area: AI, Big Data & Management
+        studyType: B.S.
+        start_date: 2024-03
+        end_date: 2028-02
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Double Major: Mobility Data Analysis Convergence"
+          - "Minor (Track): Automobile IT Convergence"
+          - "Expected graduation: Feb. 2028"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+      - institution: Daewon Foreign Language High School
+        location: Seoul, South Korea
+        area: French
+        studyType: High School Diploma
+        start_date: 2019-03
+        end_date: 2022-02
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: X:AI (AI Research Society, Kookmin University)
+        position: Vice President
+        location: Seoul, South Korea
+        start_date: 2026-10
+        end_date: present
         highlights:
-          - Relativity
-          - Description 2.
+          - Run academic sessions and manage AI and deep learning research projects across disciplines.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: FOSCAR (Autonomous Vehicle Research Club, Kookmin University)
+        position: Member / Researcher
+        location: Seoul, South Korea
+        start_date: 2025-03
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+          - Research autonomous driving algorithms, 3D kinematic and dynamic vehicle modeling, and ROS/ROS 2 mobility systems.
+          - Lead scale-car simulator testing and deep learning study groups.
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: ROS 2 Autonomous Driving Stack, 2026 AI·SW Mobility Contest (Team Leader, Team FOSCAR)
+        start_date: 2026-07
+        end_date: 2026-10
+        summary: Grand Prize (1st place), Minister of Land, Infrastructure and Transport Award.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Built a ROS 2 Humble autonomous driving system run by a hierarchical mission FSM, with predictive high-speed lane changes, occlusion-aware roundabout merging, and heading-calibrated dead reckoning for GPS-denied tunnels.
+          - Built a real-time perception and tracking pipeline combining GPU-accelerated ONNX YOLO traffic-light detection, HD-map-masked LiDAR BEV occupancy grids with shadow reasoning, and ID-free occupancy-edge Kalman filtering.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: AWS DeepRacer Championship Leagues (Team Leader)
+        start_date: 2025-10
+        end_date: 2026-01
+        summary: Excellence Award (2nd place, Mayor of Chuncheon Award) and Bronze Award.
+        highlights:
+          - Designed reward shaping for a continuous action space, optimized the PPO policy, and set waypoint speed profiles from track curvature for scale autonomous racing cars.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Vision-GPS Hybrid Traffic Sign Recognition
+        start_date: 2025-09
+        end_date: 2025-12
+        highlights:
+          - Designed a late-fusion framework combining CNN visual features with GPS location priors on GTSRB, so recognition holds up in bad weather.
+
+      - name: AI-Based EV Residual Value & Battery Health Prediction
+        start_date: 2025-09
+        end_date: 2025-12
+        highlights:
+          - Built a data-driven model estimating EV battery State of Health (SoH) and residual value for parametric insurance modeling.
+
+    Publications:
+      - title: Quantized Neural Network Warm Start Model Predictive Control and Effective Quantization Range Prediction for Real-Time Autonomous Driving
+        authors:
+          - W. Y. Jo
+          - S. H. Kim
+          - "**W. H. Jang**"
+          - S. M. Han
+          - S. J. Moon
+          - G. E. Park
+          - D. Y. Park
+          - J. S. Han
+        publisher: KSAE 2026 Spring Conference (Poster)
+        releaseDate: 2026-05
+
+    Awards:
+      - title: Grand Prize (1st Place), 2026 AI·SW Mobility Contest
+        date: 2026-10
+        awarder: Minister of Land, Infrastructure and Transport
+      - title: Bronze Award, 2025 COSS AWS DeepRacer Championship League
+        date: 2026-01
+        awarder: Inha University COSS Future Vehicle Program
+      - title: Excellence Award, D&A Session
+        date: 2025-12
+        awarder: Data Analytics Society, Kookmin University
+      - title: Excellence Award (2nd Place), 2025 Chuncheon AWS DeepRacer Championship
+        date: 2025-10
+        awarder: Mayor of Chuncheon
+      - title: Excellence Award, KBO NINE Season 2024 ESG Idea Competition
+        date: 2024-09
+        awarder: Korea Youth Entrepreneurship Foundation
+      - title: 1st Prize, 2024 KMU Mobile App Hackathon
+        date: 2024-05
+        awarder: President of Kookmin University
+      - title: Insong Cultural Foundation Scholarship (Science & Engineering Track)
+        date: 2026-10
+        awarder: Insong Cultural Foundation
+      - title: COSS Future Vehicle Performance Scholarship
+        date: 2025-09
+        awarder: Kookmin University COSS Future Vehicle Program
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, C/C++, MATLAB"
+      - name: Autonomous Driving & Robotics
+        icon: fa-solid fa-car
+        keywords: "ROS 1, ROS 2 Humble, Simulink, MORAI SIM"
+      - name: Deep Learning & Vision
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, ONNX, OpenCV"
+
+    Languages:
+      - name: Korean
+        summary: "Native"
+      - name: English
+        summary: "OPIc IH"
+      - name: French
+        summary: "DELF A2"
