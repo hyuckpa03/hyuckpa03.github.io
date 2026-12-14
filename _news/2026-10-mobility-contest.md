@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🏆 Team FOSCAR won the **Grand Prize (1st place), 대상 (국토교통부 장관상)**, at the **2026 AI·SW Mobility Contest**! I led the team as Team Leader.
+🥇 **대상 (국토교통부 장관상)**, 2026 AI·SW Mobility Contest (Team Leader)
