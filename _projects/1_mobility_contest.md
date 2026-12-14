@@ -1,14 +1,14 @@
 ---
 layout: page
 title: ROS 2 Autonomous Driving Stack
-description: 2026 AI·SW Mobility Contest, Grand Prize (1st place)
+description: 2026 AI·SW Mobility Contest · 대상 (국토교통부 장관상)
 importance: 1
 category: autonomous driving
 ---
 
 **Team Leader, Team FOSCAR** · Jul. 2026 – Oct. 2026
 
-🥇 **Grand Prize (1st place)**, Minister of Land, Infrastructure and Transport Award (국토교통부 장관상)
+🥇 **대상 (국토교통부 장관상)** · Grand Prize (1st place)
 
 ### System architecture
 

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🥇 Won **1st Prize** at the 2024 KMU Mobile App Hackathon (President of Kookmin University Award).
+🥇 Won **1st Prize, 최우수상 (국민대학교 총장상)**, at the 2024 KMU Mobile App Hackathon.

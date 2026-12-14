@@ -8,10 +8,7 @@ profile:
   align: right
   image:
   image_circular: false
-  more_info: >
-    <p>Department of AI, Big Data & Management</p>
-    <p>Kookmin University</p>
-    <p>Seoul, South Korea</p>
+  more_info:
 
 selected_papers: true
 social: true
@@ -25,12 +22,25 @@ latest_posts:
   enabled: false
 ---
 
-I'm an undergraduate at **Kookmin University**, majoring in **AI, Big Data & Management**, with a double major in **Mobility Data Analysis Convergence** and a minor track in **Automobile IT Convergence**.
+Hi! I'm an undergraduate at **Kookmin University (국민대학교)** building **autonomous driving systems**: perception, tracking, planning, and control on ROS 2.
 
-I work on autonomous driving across the full stack: perception, tracking, planning, control, and the ROS 2 systems that tie them together.
+#### 🎓 Education
 
-- 🚗 Member of **FOSCAR**, Kookmin's autonomous vehicle research club (Mar. 2025 – present). I research autonomous driving algorithms, 3D kinematic and dynamic vehicle modeling, and ROS/ROS 2 mobility systems, and lead scale-car simulator testing and deep learning study groups.
-- 🧠 **Vice President of X:AI**, Kookmin's AI research society (Oct. 2026 – present). I run academic sessions and manage AI and deep learning research projects.
-- 🥇 Team Leader of Team FOSCAR, winner of the **Grand Prize (1st place)** at the **2026 AI·SW Mobility Contest** (Minister of Land, Infrastructure and Transport Award).
+- **B.S. in AI, Big Data & Management**, Kookmin University (2024 – 2028 expected)
+- Double Major: Mobility Data Analysis Convergence · Minor: Automobile IT Convergence
 
-**Interests:** autonomous driving · perception & tracking · motion planning · model predictive control · reinforcement learning
+#### 🚗 Currently
+
+- **FOSCAR**, Autonomous Vehicle Research Club, Kookmin Univ. (2025 – present)
+  <br/>Autonomous driving algorithms, vehicle dynamics modeling, ROS/ROS 2 mobility systems
+- **Vice President, X:AI**, AI Research Society, Kookmin Univ. (2026 – present)
+
+#### 🏆 Highlights
+
+- 🥇 **대상 (국토교통부 장관상)**, 2026 AI·SW Mobility Contest (Team Leader)
+- 🥈 **최우수상 (춘천시장상)**, 2025 Chuncheon AWS DeepRacer Championship (Team Leader)
+- 📄 **KSAE 2026 Spring Conference** poster, Quantized NN Warm Start MPC
+
+#### 🔍 Interests
+
+Autonomous Driving · Perception & Tracking · Motion Planning · Model Predictive Control · Reinforcement Learning

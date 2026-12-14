@@ -52,7 +52,7 @@ cv:
       - name: ROS 2 Autonomous Driving Stack, 2026 AI·SW Mobility Contest (Team Leader, Team FOSCAR)
         start_date: 2026-07
         end_date: 2026-10
-        summary: Grand Prize (1st place), Minister of Land, Infrastructure and Transport Award.
+        summary: 대상 (국토교통부 장관상) · Grand Prize (1st place).
         highlights:
           - Built a ROS 2 Humble autonomous driving system run by a hierarchical mission FSM, with predictive high-speed lane changes, occlusion-aware roundabout merging, and heading-calibrated dead reckoning for GPS-denied tunnels.
           - Built a real-time perception and tracking pipeline combining GPU-accelerated ONNX YOLO traffic-light detection, HD-map-masked LiDAR BEV occupancy grids with shadow reasoning, and ID-free occupancy-edge Kalman filtering.
@@ -60,7 +60,7 @@ cv:
       - name: AWS DeepRacer Championship Leagues (Team Leader)
         start_date: 2025-10
         end_date: 2026-01
-        summary: Excellence Award (2nd place, Mayor of Chuncheon Award) and Bronze Award.
+        summary: 최우수상 (춘천시장상) · Excellence Award (2nd place) and 동상 · Bronze Award.
         highlights:
           - Designed reward shaping for a continuous action space, optimized the PPO policy, and set waypoint speed profiles from track curvature for scale autonomous racing cars.
 
@@ -91,42 +91,42 @@ cv:
         releaseDate: 2026-05
 
     Awards:
-      - title: Grand Prize (1st Place), 2026 AI·SW Mobility Contest
+      - title: 대상 (국토교통부 장관상) · Grand Prize (1st Place), 2026 AI·SW Mobility Contest
         date: 2026-10
         awarder: Minister of Land, Infrastructure and Transport
         authors:
           - "Minister of Land, Infrastructure and Transport"
-      - title: Bronze Award, 2025 COSS AWS DeepRacer Championship League
+      - title: 동상 (인하대학교 미래자동차사업단장상) · Bronze Award, 2025 COSS AWS DeepRacer Championship League
         date: 2026-01
         awarder: Inha University COSS Future Vehicle Program
         authors:
           - "Inha University COSS Future Vehicle Program"
-      - title: Excellence Award, D&A Session
+      - title: 우수상 · Excellence Award, D&A Session
         date: 2025-12
         awarder: Data Analytics Society, Kookmin University
         authors:
           - "Data Analytics Society, Kookmin University"
-      - title: Excellence Award (2nd Place), 2025 Chuncheon AWS DeepRacer Championship
+      - title: 최우수상 (춘천시장상) · Excellence Award (2nd Place), 2025 Chuncheon AWS DeepRacer Championship
         date: 2025-10
         awarder: Mayor of Chuncheon
         authors:
           - "Mayor of Chuncheon"
-      - title: Excellence Award, KBO NINE Season 2024 ESG Idea Competition
+      - title: 우수상 (한국청년기업가정신재단 이사장상) · Excellence Award, KBO NINE Season 2024 ESG Idea Competition
         date: 2024-09
         awarder: Korea Youth Entrepreneurship Foundation
         authors:
           - "Korea Youth Entrepreneurship Foundation"
-      - title: 1st Prize, 2024 KMU Mobile App Hackathon
+      - title: 최우수상 (국민대학교 총장상) · 1st Prize, 2024 KMU Mobile App Hackathon
         date: 2024-05
         awarder: President of Kookmin University
         authors:
           - "President of Kookmin University"
-      - title: Insong Cultural Foundation Scholarship (Science & Engineering Track)
+      - title: 인송문화재단 이공계 장학생 · Insong Cultural Foundation Scholarship (Science & Engineering Track)
         date: 2026-10
         awarder: Insong Cultural Foundation
         authors:
           - "Insong Cultural Foundation"
-      - title: COSS Future Vehicle Performance Scholarship
+      - title: 미래자동차사업단 성과형 장학생 · COSS Future Vehicle Performance Scholarship
         date: 2025-09
         awarder: Kookmin University COSS Future Vehicle Program
         authors:
