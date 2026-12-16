@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: AI, Big Data & Management @ <a href='https://www.kookmin.ac.kr/'>Kookmin University</a> · Autonomous Driving · ROS 2
+subtitle: Automobile and IT Convergence @ <a href='https://www.kookmin.ac.kr/'>Kookmin University</a> · Autonomous Driving · ROS 2
 
 profile:
   align: right
@@ -22,7 +22,7 @@ latest_posts:
   enabled: false
 ---
 
-I build **autonomous driving systems** on ROS 2, from perception and tracking to planning and control.
+I build **autonomous driving systems** on ROS 2.
 
 - 🥇 **대상 (국토교통부 장관상)**: 2026 AI·SW Mobility Contest, Team Leader
 - 🥈 **최우수상 (춘천시장상)**: 2025 AWS DeepRacer Championship, Team Leader
